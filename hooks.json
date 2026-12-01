@@ -3,14 +3,14 @@
     "SessionStart": [
       {
         "type": "command",
-        "command": "python3 ./scripts/alexein_hooks.py run antigravity session-start",
+        "command": "node ./scripts/alexein_hooks.mjs run antigravity session-start",
         "timeout": 10
       }
     ],
     "PreInvocation": [
       {
         "type": "command",
-        "command": "python3 ./scripts/alexein_hooks.py run antigravity prompt",
+        "command": "node ./scripts/alexein_hooks.mjs run antigravity prompt",
         "timeout": 10
       }
     ],
@@ -20,7 +20,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 ./scripts/alexein_hooks.py run antigravity tool",
+            "command": "node ./scripts/alexein_hooks.mjs run antigravity tool",
             "timeout": 5
           }
         ]
@@ -29,7 +29,7 @@
     "Stop": [
       {
         "type": "command",
-        "command": "python3 ./scripts/alexein_hooks.py run antigravity stop",
+        "command": "node ./scripts/alexein_hooks.mjs run antigravity stop",
         "timeout": 10
       }
     ]
