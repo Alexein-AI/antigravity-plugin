@@ -65,6 +65,6 @@ the first edit of a file brings what memory holds about it (the search names the
 about 600 tokens, and each lookup waits at most 2.5 seconds. `ALEXEIN_SIGN_IN=0` keeps the sign-in from opening on its own.
 
 `node <plugin>/scripts/alexein_hooks.mjs run antigravity pause` (or `resume`, `status`) turns this off and on. The
-hooks need [Node.js](https://nodejs.org) 18 or later on your `PATH`; they are the same script as the Claude Code
+hooks need [Node.js](https://nodejs.org) 20 or later on your `PATH`; they are the same script as the Claude Code
 plugin's
 ([claude-plugins](https://github.com/Alexein-AI/claude-plugins)).
