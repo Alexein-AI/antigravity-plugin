@@ -43,10 +43,10 @@ The plugin also adds hooks for the Antigravity CLI (`hooks.json`) and an always-
 They need the plugin signed in to your Alexein account. The first time a session starts without it, your
 browser opens Alexein's sign-in, where you choose **Allow**; nothing is copied or pasted. If you leave it, it
 opens again at most once a day, three times in all; after **Cancel** it never opens by itself again, and
-`python3 <plugin>/scripts/alexein_hooks.py run antigravity sign-in` opens it whenever you like. The key it makes is a
-personal key labelled **Antigravity · your computer's name**, listed under **My memory › Keys**, and kept in
+`node <plugin>/scripts/alexein_hooks.mjs run antigravity sign-in` opens it whenever you like. The key it makes is a
+personal key labelled **Antigravity · your computer's name**, listed under **My memory › Personal keys**, and kept in
 `~/.alexein/hooks/antigravity/`, readable only by you. Instead, a key of your own can go in `ALEXEIN_API_KEY` (a personal
-key from **My memory › Keys**, **Read and write**; or `api_key` in `~/.config/alexein/hooks.json`). It is used
+key from **My memory › Personal keys**, **Read and write**; or `api_key` in `~/.config/alexein/hooks.json`). It is used
 only once Alexein says it is a personal key: a project's key (the one your own app uses) would save your sessions
 to an app user of that project. With a self-hosted `ALEXEIN_API_URL`, the sign-in opens only once
 `ALEXEIN_CONSOLE_URL` names that Alexein's app.
@@ -64,6 +64,7 @@ Three behaviours are off unless their environment variable is `1`, while they ar
 the first edit of a file brings what memory holds about it (the search names the file and up to six names from the edit, never the file's contents) before the model's next step; with `ALEXEIN_ASK_CATCH` a reply that ends by asking you something memory may hold is sent back once to look first. Each adds only what bears on what was asked, at most
 about 600 tokens, and each lookup waits at most 2.5 seconds. `ALEXEIN_SIGN_IN=0` keeps the sign-in from opening on its own.
 
-`python3 <plugin>/scripts/alexein_hooks.py run antigravity pause` (or `resume`, `status`) turns this off and on. The
-hooks need `python3`; they are the same script as the Claude Code plugin's
+`node <plugin>/scripts/alexein_hooks.mjs run antigravity pause` (or `resume`, `status`) turns this off and on. The
+hooks need [Node.js](https://nodejs.org) 20 or later on your `PATH`; they are the same script as the Claude Code
+plugin's
 ([claude-plugins](https://github.com/Alexein-AI/claude-plugins)).
