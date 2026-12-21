@@ -38,7 +38,7 @@ plugin, or disconnect Antigravity in the Alexein app under **AI assistants**.
 
 ## Recall and saving sessions
 
-The plugin also adds hooks for the Antigravity CLI (`hooks.json`) and an always-on rule, `rules/AGENTS.md`, with the note on how to use the memory tools. Until they are signed in they only keep that rule; nothing is read or sent.
+The plugin also adds hooks for the Antigravity CLI (`hooks.json`) and an always-on rule, `rules/AGENTS.md`, with the note on how to use the memory tools, and a skill, `alexein-memory` (`skills/alexein-memory/SKILL.md`), with the whole of it. Until they are signed in they only keep that rule; nothing is read or sent.
 
 They need the plugin signed in to your Alexein account. The first time a session starts without it, your
 browser opens Alexein's sign-in, where you choose **Allow**; nothing is copied or pasted. If you leave it, it
